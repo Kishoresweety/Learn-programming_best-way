@@ -1,5 +1,3 @@
-# Learn-programming_best-way
-
 # 📝 Write Great Code – Master Checklist
 
 # ⚙️ 1. Understand the Machine (Vol. 1)
